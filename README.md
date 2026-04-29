@@ -6,7 +6,7 @@ An AI-powered web application that helps citizens discover and understand the go
 
 - **🧠 AI Chat Matchmaking**: Uses NLP to extract user details from unstructured text and match them with government schemes using the Groq API.
 - **📄 Manual Form Entry**: Fast and responsive manual entry form for users to input their demographics (age, income, category, occupation).
-- **🎯 Smart Scoring Algorithm**: Ranks matched schemes based on eligibility confidence scores and provides plain English reasoning for why a user qualifies.
+- **🎯 Smart Scoring Algorithm**: Ranks matched schemes using a hybrid approach combining rule-based filtering with **TF-IDF Vectorization** and **Cosine Similarity** to calculate precise eligibility confidence scores. It also provides plain English reasoning for why a user qualifies.
 - **🌐 34+ Official Schemes Indexed**: Comprehensive database of schemes including PM Kisan, Ayushman Bharat, PM Jan Dhan Yojana, MGNREGA, and many more.
 - **🔗 Direct Official Links**: Automatically provides direct application links to the official government portals for all matched schemes.
 - **📞 Help & Support Pipeline**: Integrated SQLite database system to capture user contact requests for further assistance.
@@ -16,7 +16,7 @@ An AI-powered web application that helps citizens discover and understand the go
 
 - **Frontend**: React.js, React Router DOM v6+, Vanilla CSS (Glassmorphism & Flexbox/Grid)
 - **Backend**: Python 3, FastAPI, Uvicorn, SQLAlchemy (SQLite)
-- **AI/NLP**: Groq API for lightning-fast inference
+- **AI/NLP**: Groq API for unstructured text extraction, TF-IDF (Scikit-learn) & Cosine Similarity for semantic scheme matching
 - **Core Libraries**: Pydantic, Scikit-learn, Pandas, NumPy
 
 ## 🚀 Getting Started
