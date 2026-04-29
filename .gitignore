@@ -1,0 +1,27 @@
+# Environments
+.env
+.env.local
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite3
+# Databases
+*.db
+*.sqlite3

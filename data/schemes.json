@@ -1,0 +1,308 @@
+[
+  {
+    "name": "PM Kisan",
+    "min_age": 18, "max_income": 200000,
+    "occupation": "farmer", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "₹6,000/year direct income support",
+    "description": "Income support for small and marginal farmers",
+    "link": "https://pmkisan.gov.in/"
+  },
+  {
+    "name": "Ayushman Bharat (PM-JAY)",
+    "min_age": 0, "max_income": 300000,
+    "occupation": "all", "state": "all", "category": "economically_weak",
+    "gender": "all", "disability": "all",
+    "benefit": "Health insurance up to ₹5 lakh/year",
+    "description": "Healthcare coverage for poor and vulnerable families",
+    "link": "https://mera.pmjay.gov.in/"
+  },
+  {
+    "name": "PM Jan Dhan Yojana",
+    "min_age": 10, "max_income": 500000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Zero balance bank account with RuPay debit card",
+    "description": "Financial inclusion through universal banking access",
+    "link": "https://pmjdy.gov.in/"
+  },
+  {
+    "name": "National Scholarship Scheme",
+    "min_age": 17, "max_age": 30, "max_income": 300000,
+    "occupation": "student", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Scholarship up to ₹50,000/year",
+    "description": "Financial aid for students pursuing higher education",
+    "link": "https://scholarships.gov.in/"
+  },
+  {
+    "name": "PM Awas Yojana",
+    "min_age": 18, "max_income": 300000,
+    "occupation": "all", "state": "all", "category": "economically_weak",
+    "gender": "all", "disability": "all",
+    "benefit": "Subsidy up to ₹2.67 lakh for housing",
+    "description": "Affordable housing scheme for low income groups",
+    "link": "https://pmaymis.gov.in/"
+  },
+  {
+    "name": "MGNREGA",
+    "min_age": 18, "max_income": 200000,
+    "occupation": "daily_wage_worker", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "100 days guaranteed wage employment per year",
+    "description": "Employment guarantee scheme for rural households",
+    "link": "https://nrega.nic.in/"
+  },
+  {
+    "name": "PM Ujjwala Yojana",
+    "min_age": 18, "max_income": 200000,
+    "occupation": "all", "state": "all", "category": "economically_weak",
+    "gender": "female", "disability": "all",
+    "benefit": "Free LPG connection with first cylinder",
+    "description": "Clean cooking fuel for women from poor households",
+    "link": "https://www.pmuy.gov.in/"
+  },
+  {
+    "name": "Stand Up India",
+    "min_age": 18, "max_income": 1000000,
+    "occupation": "entrepreneur", "state": "all", "category": "sc_st_obc",
+    "gender": "all", "disability": "all",
+    "benefit": "Bank loans ₹10 lakh to ₹1 crore for business",
+    "description": "Promotes entrepreneurship among SC/ST/OBC communities",
+    "link": "https://www.standupmitra.in/"
+  },
+  {
+    "name": "Startup India",
+    "min_age": 18, "max_income": 1000000,
+    "occupation": "entrepreneur", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Funding, tax benefits and mentorship",
+    "description": "Support for startups and innovation-driven businesses",
+    "link": "https://www.startupindia.gov.in/"
+  },
+  {
+    "name": "PM Fasal Bima Yojana",
+    "min_age": 18, "max_income": 500000,
+    "occupation": "farmer", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Crop insurance at nominal premium",
+    "description": "Insurance coverage against crop loss due to natural calamities",
+    "link": "https://pmfby.gov.in/"
+  },
+  {
+    "name": "Atal Pension Yojana",
+    "min_age": 18, "max_age": 40, "max_income": 500000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Monthly pension ₹1,000–₹5,000 after age 60",
+    "description": "Pension scheme for workers in the unorganized sector",
+    "link": "https://npscra.nsdl.co.in/scheme-details.php"
+  },
+  {
+    "name": "Beti Bachao Beti Padhao",
+    "min_age": 0, "max_income": 300000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "female", "disability": "all",
+    "benefit": "Education grants and welfare support for girls",
+    "description": "Promotes girl child education and welfare",
+    "link": "https://wcd.nic.in/bbbp-scheme"
+  },
+  {
+    "name": "PM Garib Kalyan Anna Yojana",
+    "min_age": 0, "max_income": 200000,
+    "occupation": "all", "state": "all", "category": "economically_weak",
+    "gender": "all", "disability": "all",
+    "benefit": "5 kg free food grains per person per month",
+    "description": "Food security scheme for poor households",
+    "link": "https://dfpd.gov.in/"
+  },
+  {
+    "name": "Skill India Mission (PMKVY)",
+    "min_age": 15, "max_age": 35, "max_income": 500000,
+    "occupation": "student", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Free skill training with ₹8,000 reward on completion",
+    "description": "Vocational training and certification for Indian youth",
+    "link": "https://www.pmkvyofficial.org/"
+  },
+  {
+    "name": "Digital India",
+    "min_age": 0, "max_income": 1000000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Access to e-governance and digital services",
+    "description": "Promotes digital infrastructure and services for all citizens",
+    "link": "https://digitalindia.gov.in/"
+  },
+  {
+    "name": "PM Mudra Yojana",
+    "min_age": 18, "max_income": 1000000,
+    "occupation": "self_employed", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Collateral-free loans up to ₹10 lakh",
+    "description": "Financial support for micro and small businesses",
+    "link": "https://www.mudra.org.in/"
+  },
+  {
+    "name": "National Food Security Act",
+    "min_age": 0, "max_income": 200000,
+    "occupation": "all", "state": "all", "category": "economically_weak",
+    "gender": "all", "disability": "all",
+    "benefit": "Rice at ₹3/kg, wheat at ₹2/kg, coarse grain at ₹1/kg",
+    "description": "Legal entitlement to subsidized food grains for the poor",
+    "link": "https://nfsa.gov.in/"
+  },
+  {
+    "name": "PM Suraksha Bima Yojana",
+    "min_age": 18, "max_age": 70, "max_income": 500000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Accident insurance cover ₹2 lakh at ₹20/year",
+    "description": "Low-cost personal accident insurance scheme",
+    "link": "https://jansuraksha.gov.in/"
+  },
+  {
+    "name": "PM Jeevan Jyoti Bima Yojana",
+    "min_age": 18, "max_age": 50, "max_income": 500000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Life insurance cover ₹2 lakh at ₹436/year",
+    "description": "Life insurance coverage at a very low premium",
+    "link": "https://jansuraksha.gov.in/"
+  },
+  {
+    "name": "Swachh Bharat Mission",
+    "min_age": 0, "max_income": 1000000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Free toilet construction grant up to ₹12,000",
+    "description": "Promotes cleanliness, sanitation and open-defecation free India",
+    "link": "https://swachhbharatmission.gov.in/"
+  },
+  {
+    "name": "PM Matsya Sampada Yojana",
+    "min_age": 18, "max_income": 500000,
+    "occupation": "fisherman", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Subsidized loans and insurance for fishermen",
+    "description": "Development of fisheries sector and welfare of fishermen",
+    "link": "https://pmmsy.dof.gov.in/"
+  },
+  {
+    "name": "Kisan Credit Card (KCC)",
+    "min_age": 18, "max_income": 500000,
+    "occupation": "farmer", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Short-term crop loans at 4% interest",
+    "description": "Flexible credit access for farmers for agricultural needs",
+    "link": "https://www.myscheme.gov.in/schemes/kcc"
+  },
+  {
+    "name": "ADIP Scheme (Disabled Persons)",
+    "min_age": 0, "max_income": 200000,
+    "occupation": "all", "state": "all", "category": "disabled",
+    "gender": "all", "disability": "physical",
+    "benefit": "Free assistive devices like wheelchairs, hearing aids",
+    "description": "Provides assistive devices to persons with disabilities",
+    "link": "https://disabilityaffairs.gov.in/"
+  },
+  {
+    "name": "Indira Gandhi National Disability Pension",
+    "min_age": 18, "max_income": 200000,
+    "occupation": "all", "state": "all", "category": "disabled",
+    "gender": "all", "disability": "physical",
+    "benefit": "₹300/month disability pension",
+    "description": "Monthly financial assistance for persons with severe disabilities",
+    "link": "https://nsap.nic.in/"
+  },
+  {
+    "name": "Indira Gandhi National Old Age Pension (IGNOAPS)",
+    "min_age": 60, "max_income": 200000,
+    "occupation": "retired", "state": "all", "category": "economically_weak",
+    "gender": "all", "disability": "all",
+    "benefit": "₹200–₹500/month old age pension",
+    "description": "Social security pension for destitute senior citizens",
+    "link": "https://nsap.nic.in/"
+  },
+  {
+    "name": "Senior Citizen Savings Scheme (SCSS)",
+    "min_age": 60, "max_income": 1000000,
+    "occupation": "retired", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "8.2% interest per annum on deposits",
+    "description": "High-interest savings scheme exclusively for senior citizens",
+    "link": "https://www.indiapost.gov.in/"
+  },
+  {
+    "name": "PM Jan Vikas Karyakram",
+    "min_age": 0, "max_income": 300000,
+    "occupation": "all", "state": "all", "category": "minority",
+    "gender": "all", "disability": "all",
+    "benefit": "Infrastructure and skill development grants",
+    "description": "Socio-economic development of minority communities",
+    "link": "https://www.minorityaffairs.gov.in/"
+  },
+  {
+    "name": "Nai Roshni (Minority Women Leadership)",
+    "min_age": 18, "max_age": 65, "max_income": 300000,
+    "occupation": "all", "state": "all", "category": "minority",
+    "gender": "female", "disability": "all",
+    "benefit": "Leadership training and empowerment programs",
+    "description": "Empowerment and leadership training for minority women",
+    "link": "https://nairoshni-moma.gov.in/"
+  },
+  {
+    "name": "Building & Construction Workers Welfare",
+    "min_age": 18, "max_age": 60, "max_income": 200000,
+    "occupation": "daily_wage_worker", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Medical, maternity, education and pension benefits",
+    "description": "Social security for building and construction workers",
+    "link": "https://www.myscheme.gov.in/"
+  },
+  {
+    "name": "PM Vishwakarma Yojana",
+    "min_age": 18, "max_income": 300000,
+    "occupation": "artisan", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Collateral-free loan up to ₹3 lakh at 5% interest",
+    "description": "Support for traditional artisans and craftspersons",
+    "link": "https://pmvishwakarma.gov.in/"
+  },
+  {
+    "name": "Mahila Shakti Kendra",
+    "min_age": 18, "max_income": 500000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "female", "disability": "all",
+    "benefit": "Skill training, digital literacy and self-employment support",
+    "description": "Empowerment of rural women through community engagement",
+    "link": "https://wcd.nic.in/"
+  },
+  {
+    "name": "Sukanya Samriddhi Yojana",
+    "min_age": 0, "max_age": 10, "max_income": 1000000,
+    "occupation": "all", "state": "all", "category": "all",
+    "gender": "female", "disability": "all",
+    "benefit": "8.2% interest per annum — tax-free savings for girl child",
+    "description": "Long-term savings scheme to secure the future of girl children",
+    "link": "https://www.indiapost.gov.in/"
+  },
+  {
+    "name": "e-Shram Card Scheme",
+    "min_age": 16, "max_age": 59, "max_income": 300000,
+    "occupation": "self_employed", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "₹2 lakh accident insurance + social security benefits",
+    "description": "National database and social security for unorganized workers",
+    "link": "https://eshram.gov.in/"
+  },
+  {
+    "name": "PMEGP (Employment Generation)",
+    "min_age": 18, "max_income": 500000,
+    "occupation": "unemployed", "state": "all", "category": "all",
+    "gender": "all", "disability": "all",
+    "benefit": "Subsidy 15–35% on project cost up to ₹50 lakh",
+    "description": "Generates self-employment opportunities for unemployed youth",
+    "link": "https://www.kviconline.gov.in/pmegpeportal/"
+  }
+]

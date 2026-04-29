@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+
+pydantic
+
+scikit-learn
+numpy
+pandas
+
+joblib
+
+python-multipart
+
+# Optional (if you add NLP improvements later)
+nltk
+
+# Optional (if using MongoDB)
+pymongo
+
+# Optional (for CORS if frontend is separate)
+fastapi-cors
